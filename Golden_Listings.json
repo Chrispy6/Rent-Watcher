@@ -3887,41 +3887,5 @@
         "daysOnMarket": 33
       }
     }
-  },
-  {
-    "id": "16301-W-14th-Ave,-Golden,-CO-80401",
-    "formattedAddress": "16301 W 14th Ave, Golden, CO 80401",
-    "addressLine1": "16301 W 14th Ave",
-    "addressLine2": null,
-    "city": "Golden",
-    "state": "CO",
-    "stateFips": "08",
-    "zipCode": "80401",
-    "county": "Jefferson",
-    "countyFips": "059",
-    "latitude": 39.738995,
-    "longitude": -105.183423,
-    "propertyType": "Single Family",
-    "bedrooms": 6,
-    "bathrooms": 2,
-    "squareFootage": 1900,
-    "status": "Active",
-    "price": 4496,
-    "listingType": "Standard",
-    "listedDate": "2026-11-26T00:00:00.000Z",
-    "removedDate": null,
-    "createdDate": "2026-11-26T00:00:00.000Z",
-    "lastSeenDate": "2026-12-13T02:30:26.671Z",
-    "daysOnMarket": 18,
-    "history": {
-      "2026-11-26": {
-        "event": "Rental Listing",
-        "price": 4496,
-        "listingType": "Standard",
-        "listedDate": "2026-11-26T00:00:00.000Z",
-        "removedDate": null,
-        "daysOnMarket": 18
-      }
-    }
   }
 ]
